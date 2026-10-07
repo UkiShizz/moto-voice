@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Moto Voice</string>
+    <string name="voice_channel_name">Голосовая комната</string>
+    <string name="voice_channel_description">Активный локальный разговор</string>
+</resources>
